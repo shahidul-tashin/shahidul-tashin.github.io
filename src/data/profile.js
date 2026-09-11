@@ -13,7 +13,7 @@ export const profile = {
     researchgate: "https://www.researchgate.net/profile/Md-Islam-Tashin",
   },
   stats: [
-    { value: "4.00/4.00", label: "PMSCS CGPA (to date)" },
+    
     { value: "7 yrs", label: "College-level teaching" },
     { value: "1", label: "Published paper" },
     { value: "2", label: "Degrees in Genetic Engineering" },
