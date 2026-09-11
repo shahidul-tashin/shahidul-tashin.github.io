@@ -10,8 +10,7 @@ export const profile = {
   links: {
     github: "https://github.com/shahidul-tashin",
     linkedin: "https://www.linkedin.com/in/msi-tashin/",
-    researchgate:
-      "https://www.researchgate.net/profile/Md-Islam-Tashin",
+    researchgate: "https://www.researchgate.net/profile/Md-Islam-Tashin",
   },
   stats: [
     { value: "4.00/4.00", label: "PMSCS CGPA (to date)" },
@@ -33,11 +32,7 @@ export const profile = {
       "Classical ML baselines",
     ],
     data: ["Clinical CT scan images", "Paired radiology reports"],
-    themes: [
-      "Medical imaging",
-      "Explainable AI",
-      "Healthcare AI deployment",
-    ],
+    themes: ["Medical imaging", "Explainable AI", "Healthcare AI deployment"],
   },
   researchInterests: [
     {
@@ -76,26 +71,25 @@ export const profile = {
   ],
   education: [
     {
-      degree: "Professional Master's in Computer Science (PMSCS)",
+      degree: "Master of Science (M.Sc.) in Computer Science.",
       institution: "Jahangirnagar University",
       period: "In progress",
-      detail: "CGPA 4.00/4.00 across 1st and 2nd semesters (completed)",
+      // detail: "CGPA 4.00/4.00 across 1st and 2nd semesters (completed)",
       current: true,
       semesters: [
         {
           label: "1st Semester",
-          cgpa: "4.00 / 4.00",
+          // cgpa: "4.00 / 4.00",
           courses: [
             "Programming Languages",
             "Data Structures and Algorithms",
-            "Data Communication",
-            "Software Engineering",
-            "Database Management",
+            "Data Communication and Computer Networks",
+            "Software Engineering and Database Systems",
           ],
         },
         {
           label: "2nd Semester",
-          cgpa: "4.00 / 4.00",
+          // cgpa: "4.00 / 4.00",
           courses: [
             "Machine Learning",
             "Deep Learning",
@@ -105,12 +99,12 @@ export const profile = {
         },
         {
           label: "3rd Semester",
-          cgpa: "Ongoing",
+          // cgpa: "Ongoing",
           courses: [
             "Digital Image Processing",
             "Introduction to Data Science",
-            "Computer Architecture",
-            "Artificial Intelligence",
+            "Computer Architecture And Operating System",
+            "Artificial Intelligence and Expert Systems",
           ],
         },
       ],
