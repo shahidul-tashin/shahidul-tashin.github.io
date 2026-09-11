@@ -8,7 +8,7 @@ const links = [
   { to: "/research", label: "Research" },
   { to: "/education", label: "Education" },
   { to: "/publications", label: "Publications" },
-  { to: "/travel", label: "Travel" },
+  { to: "/travel", label: "Visited Countries" },
   { to: "/resources", label: "Resources" },
   { to: "/writings", label: "Writings" },
   { to: "/contact", label: "Contact" },
@@ -19,12 +19,12 @@ export default function Navbar() {
 
   return (
     <div className="sticky top-0 z-50 bg-base-100/80 backdrop-blur">
-      <div className="flex justify-end max-w-full py-5 items-center sm:px-6">
+      <div className="flex items-center justify-end max-w-full py-5 sm:px-6">
         <NavLink
           to="/"
-          className="font-display text-3xl text-emerald-900 mr-5 font-bold tracking-tight"
+          className="mr-5 text-3xl font-bold tracking-tight font-display text-emerald-900"
         >
-          <span className="text-primary font-mono text-sm align-middle mr-5">
+          <span className="mr-5 font-mono text-sm align-middle text-primary">
             
           </span>
           {profile.shortName}
@@ -70,7 +70,7 @@ export default function Navbar() {
             <label tabIndex={0} className="btn btn-ghost btn-circle btn-sm">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                className="h-5 w-5"
+                className="w-5 h-5"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -85,7 +85,7 @@ export default function Navbar() {
             </label>
             <ul
               tabIndex={0}
-              className="menu dropdown-content menu-sm z-50 mt-3 w-44 rounded-box bg-base-200 p-2 shadow"
+              className="z-50 p-2 mt-3 shadow menu dropdown-content menu-sm w-44 rounded-box bg-base-200"
             >
               {links.map((link) => (
                 <li key={link.to}>

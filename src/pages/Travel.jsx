@@ -10,19 +10,19 @@ function formatDate(value) {
 
 export default function Travel() {
   return (
-    <div className="mx-auto max-w-5xl px-4 pb-24 pt-12 sm:px-6 sm:pt-16">
+    <div className="max-w-5xl px-4 pt-12 pb-24 mx-auto sm:px-6 sm:pt-16">
       <p className="roi-tag text-primary">06 // travel</p>
-      <h1 className="mt-3 font-display text-3xl font-semibold sm:text-4xl">
-        Travel Log
+      <h1 className="mt-3 text-3xl font-semibold font-display sm:text-4xl">
+        List of my visited countries
       </h1>
-      <p className="mt-3 max-w-2xl text-base-content/75">
+      <p className="max-w-2xl mt-3 text-base-content/75">
         A running record of trips outside the lab and the classroom.         <code className="font-mono text-xs text-secondary">
           {/* src/data/travel.js */}
         </code>{" "}
         {/* to add your own. */}
       </p>
 
-      <section className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="grid gap-6 mt-10 sm:grid-cols-2 lg:grid-cols-3">
         {travelPosts.map((post, i) => {
           const a = accentAt(i);
           return (
@@ -35,7 +35,7 @@ export default function Travel() {
                     <img
                       src={post.image}
                       alt={post.title}
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105"
                     />
                   ) : (
                     <span className="font-mono text-[0.65rem] uppercase tracking-wide text-base-content/40">
@@ -43,7 +43,7 @@ export default function Travel() {
                     </span>
                   )}
                 </div>
-                <div className="flex flex-1 flex-col p-5">
+                <div className="flex flex-col flex-1 p-5">
                   <div className="flex flex-wrap gap-1.5">
                     {post.tags.map((t) => (
                       <span
@@ -54,13 +54,13 @@ export default function Travel() {
                       </span>
                     ))}
                   </div>
-                  <h2 className="mt-3 font-display text-base font-semibold">
+                  <h2 className="mt-3 text-base font-semibold font-display">
                     {post.title}
                   </h2>
                   <p className="mt-1 font-mono text-[0.65rem] text-base-content/50">
                     {post.location} · {formatDate(post.date)}
                   </p>
-                  <p className="mt-3 flex-1 text-sm leading-relaxed text-base-content/75">
+                  <p className="flex-1 mt-3 text-sm leading-relaxed text-base-content/75">
                     {post.excerpt}
                   </p>
                 </div>
