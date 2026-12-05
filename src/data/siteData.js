@@ -16,29 +16,31 @@
 
 export const siteConfig = {
   // Path to headshot inside the /public folder (e.g., '/profile.jpg')
-  profileImage: '/profile.jpg',
+  profileImage: "/profile.jpg",
   // Path to downloadable CV PDF inside the /public folder (e.g., '/cv.pdf')
-  cvPdfPath: '/cv.pdf',
+  cvPdfPath: "/cv.pdf",
   // Contact info (shared across languages)
-  email: 'shahidul.du.geb@gmail.com',
-  phone: '+8801572104998',
-  websiteUrl: 'https://shahidul-tashin.github.io',
+  email: "shahidul.du.geb@gmail.com",
+  phone: "+8801572104998",
+  websiteUrl: "https://shahidul-tashin.github.io",
 
   // Update these URLs with your exact academic profile links
   socialLinks: {
-    googleScholar: 'https://scholar.google.com/', // TODO: Replace with your Google Scholar profile URL
-    github: 'https://github.com/shahidul-tashin',
-    linkedin: 'https://www.linkedin.com/', // TODO: Replace with your LinkedIn profile URL
-    orcid: 'https://orcid.org/', // TODO: Replace with your ORCID URL (e.g., https://orcid.org/0000-0000-0000-0000)
-    researchGate: 'https://www.researchgate.net/', // TODO: Replace with your ResearchGate URL
-    email: 'mailto:shahidul.du.geb@gmail.com',
+    googleScholar:
+      "https://scholar.google.com/citations?user=a1NxTHcAAAAJ&hl=en", // TODO: Replace with your Google Scholar profile URL
+    github: "https://github.com/shahidul-tashin",
+    linkedin: "https://www.linkedin.com/in/msi-tashin/",
+    orcid: "https://orcid.org/0009-0005-2540-6159", //
+    researchGate:
+      "https://www.researchgate.net/profile/Md-Islam-Tashin?ev=hdr_xprf", //
+    email: "mailto:shahidul.du.geb@gmail.com",
   },
 };
 
 export const siteContent = {
   en: {
     nav: {
-      brandName: 'Md Shahidul Islam',
+      brandName: 'Shahidul Islam Tashin',
       links: [
         { to: '/', label: 'About' },
         { to: '/research', label: 'Research' },
@@ -67,7 +69,7 @@ export const siteContent = {
 
     sections: {
       researchInterests: 'Research Interests',
-      news: 'News',
+      news: 'Latest News...',
       selectedPublications: 'Selected Publications & Manuscripts',
       viewAllPublications: 'View all publications & presentations →',
       researchPageTitle: 'Research',
@@ -139,7 +141,7 @@ export const siteContent = {
       },
       {
         date: '2015–2025',
-        text: 'Co-founded and led iNSPiRE Academic and Admission Care across two districts, delivering 5,000+ Mathematics lectures and mentoring hundreds of students into DU and JU.',
+        text: 'Co-founded and led iNSPiRE Academic and Admission Care across two districts, delivering 5,000+ Mathematics lectures and mentoring thousands of students into DU and JU.',
       },
       {
         date: 'Mar 2016',

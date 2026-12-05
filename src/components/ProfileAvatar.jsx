@@ -1,23 +1,22 @@
-import { useState } from 'react';
-import { siteConfig } from '../data/siteData';
+import { useState } from "react";
+import { Mail, MapPin, Building2 } from "lucide-react";
+import { siteConfig } from "../data/siteData";
+import { useApp } from "../context/AppContext";
 
-/**
- * Circular academic headshot component.
- * Automatically renders `/public/profile.jpg` when available,
- * and falls back to a refined scholarly monogram silhouette if not yet added.
- */
 export default function ProfileAvatar({ name }) {
   const [imgError, setImgError] = useState(false);
+  const { lang } = useApp();
 
   return (
-    <div className="shrink-0">
-      <div className="w-36 h-36 sm:w-44 sm:h-44 rounded-full overflow-hidden border-2 border-primary/25 bg-base-200 shadow-sm flex items-center justify-center">
+    <div className="shrink-0 w-52 sm:w-56 flex flex-col items-center sm:items-start">
+      {/* 👇 CHANGE SIZE & SHAPE ON THIS LINE (see shape options below) */}
+      <div className="w-52 h-60 sm:w-56 sm:h-64 rounded-xl overflow-hidden border border-base-300 bg-base-200 shadow-sm flex items-center justify-center">
         {!imgError ? (
           <img
             src={siteConfig.profileImage}
             alt={name}
             onError={() => setImgError(true)}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-top"
           />
         ) : (
           <div
@@ -41,6 +40,43 @@ export default function ProfileAvatar({ name }) {
             </span>
           </div>
         )}
+      </div>
+
+      {/* 👇 SHORT INTRO & CONTACT ADDRESS UNDER THE IMAGE */}
+      <div className="mt-4 w-full space-y-2 text-xs font-ui text-base-content/75 border-t border-base-300 pt-3 text-left">
+        <p className="font-semibold text-base-content text-[13px]">
+          {lang === "bn"
+            ? "গ্র্যাজুয়েট রিসার্চ অ্যাসিস্ট্যান্ট"
+            : "Graduate Research Assistant"}
+        </p>
+
+        <div className="flex items-start gap-2">
+          <Building2 className="w-3.5 h-3.5 text-primary shrink-0 mt-0.5" />
+          <span>
+            {lang === "bn"
+              ? "সিএসই বিভাগ, জাহাঙ্গীরনগর বিশ্ববিদ্যালয়"
+              : "Dept. of CSE, Jahangirnagar University"}
+          </span>
+        </div>
+
+        <div className="flex items-start gap-2">
+          <MapPin className="w-3.5 h-3.5 text-primary shrink-0 mt-0.5" />
+          <span>
+            {lang === "bn"
+              ? "সাভার, ঢাকা, বাংলাদেশ"
+              : "Savar, Dhaka, Bangladesh"}
+          </span>
+        </div>
+
+        <div className="flex items-start gap-2">
+          <Mail className="w-3.5 h-3.5 text-primary shrink-0 mt-0.5" />
+          <a
+            href={siteConfig.socialLinks.email}
+            className="text-primary hover:underline break-all"
+          >
+            {siteConfig.email}
+          </a>
+        </div>
       </div>
     </div>
   );

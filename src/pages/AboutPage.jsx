@@ -86,13 +86,13 @@ export default function AboutPage() {
           {/* Academic Profiles Icon Row */}
           <div className="mt-5 flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
             {socialItems.map(({ label, href, icon: Icon }) => {
-              const isMail = href.startsWith('mailto:');
+              const isMail = href.startsWith("mailto:");
               return (
                 <a
                   key={label}
                   href={href}
-                  target={isMail ? undefined : '_blank'}
-                  rel={isMail ? undefined : 'noopener noreferrer'}
+                  target={isMail ? undefined : "_blank"}
+                  rel={isMail ? undefined : "noopener noreferrer"}
                   title={label}
                   aria-label={label}
                   className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md border border-base-300 bg-base-100 text-primary hover:bg-primary hover:text-primary-content hover:border-primary transition-colors font-ui text-xs font-medium"
@@ -128,15 +128,29 @@ export default function AboutPage() {
 
       {/* ==================== NEWS ==================== */}
       <section aria-labelledby="news-heading">
-        <h2
+        {/* <h2
           id="news-heading"
           className="academic-section-title font-serif-academic text-xl sm:text-2xl text-primary"
         >
           {content.sections.news}
+        </h2> */}
+
+        <h2
+          id="news-heading"
+          className="academic-section-title font-serif-academic text-xl sm:text-2xl text-primary flex items-center gap-2.5"
+        >
+          <span className="relative flex h-3 w-3" aria-hidden="true">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-500 opacity-75"></span>
+            <span className="relative inline-flex rounded-full h-3 w-3 bg-red-600"></span>
+          </span>
+          {content.sections.news}
         </h2>
         <ul className="space-y-3.5">
           {content.news.map((item, idx) => (
-            <li key={idx} className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5">
+            <li
+              key={idx}
+              className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-5"
+            >
               <span className="font-ui text-xs sm:text-sm font-semibold text-primary sm:w-32 shrink-0">
                 {item.date}
               </span>
