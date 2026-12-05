@@ -1,76 +1,38 @@
-# Md. Shahidul Islam Tashin — Portfolio
+# Md Shahidul Islam — Academic Personal Website
 
-A PhD-application portfolio site built with **React + Vite**, **React Router**,
-**Tailwind CSS**, and **DaisyUI**, with custom light/dark themes (`scanLight`
-/ `scanDark`) inspired by radiology-viewer "region of interest" annotations —
-a nod to the CT-scan explainable AI research described in the site.
+A classic minimal academic personal site built with **React**, **React Router**, **Tailwind CSS**, and **DaisyUI**, tailored for prospective PhD applicants.
 
-## 1. Run it locally
+## Features
+- **Classic Minimal Academic Design**: Clean white background, scholarly serif typography (`Source Serif 4` + `Noto Serif Bengali`), and classic academic navy blue (`#1B365D`) accents.
+- **Light & Dark Mode ("White / Black Mood")**: Instant DaisyUI theme toggle persisted in `localStorage`.
+- **English & Bangla Mode (`EN / বাংলা`)**: Full bilingual content switch across all pages, persisted in `localStorage`.
+- **Easy Manual Editing**: Almost all text, links, news, publications, and CV entries live in a single file: `src/data/siteData.js`.
+- **6 Academic Pages via React Router**: About (Homepage), Research, Publications (with filters & BibTeX copy), Teaching & Outreach, Printable CV, and Contact.
+
+## Quick Customization Guide
+
+1. **Add Your Headshot**:
+   Place a square headshot photo at `public/profile.jpg`. (Until then, an academic monogram placeholder is shown automatically.)
+2. **Add Your Downloadable CV PDF**:
+   Place your CV PDF at `public/cv.pdf` to power the **Download PDF** button on the CV page.
+3. **Update Profile Links & Content**:
+   Open `src/data/siteData.js` and edit:
+   - `siteConfig.socialLinks` (Google Scholar, GitHub, LinkedIn, ORCID, ResearchGate, Email)
+   - `siteContent.en` (English text) and `siteContent.bn` (Bangla text)
+4. **Adjust Theme Colors**:
+   Edit the custom DaisyUI themes `academic-light` and `academic-dark` in `src/index.css`.
+
+## Local Development
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the URL Vite prints (usually `http://localhost:5173`).
+## Build & Deploy to GitHub Pages (`shahidul-tashin.github.io`)
 
-## 2. Edit your content
-
-Everything text-based (name, bio, education, publications, links) lives in
-one file:
-
-```
-src/data/profile.js
+```bash
+npm run build
 ```
 
-Change the values there and every page updates automatically. Pages
-themselves are in `src/pages/`, shared UI in `src/components/`.
-
-## 3. Deploy to `shahidul-tashin.github.io`
-
-This is a **user/organization page**, so it must live in a repo named
-exactly `shahidul-tashin.github.io`, and the site is served from that repo
-directly (no subpath).
-
-### Steps
-
-1. Create a GitHub repo named `shahidul-tashin.github.io`.
-2. Push this project's code to the `main` branch of that repo:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial portfolio"
-   git branch -M main
-   git remote add origin https://github.com/shahidul-tashin/shahidul-tashin.github.io.git
-   git push -u origin main
-   ```
-3. In the repo on GitHub: **Settings → Pages → Build and deployment → Source**,
-   choose **GitHub Actions**.
-4. That's it — the included workflow at
-   `.github/workflows/deploy.yml` will build the site with `npm run build`
-   and publish the `dist/` output automatically on every push to `main`.
-5. After the first successful run (check the **Actions** tab), your site is
-   live at **https://shahidul-tashin.github.io**.
-
-### Routing note
-
-The app uses `HashRouter` (URLs like `/#/research`) instead of `BrowserRouter`
-specifically so it works out of the box on GitHub Pages without extra
-`404.html` redirect tricks. If you'd rather have clean URLs
-(`/research` instead of `/#/research`), swap `HashRouter` for `BrowserRouter`
-in `src/App.jsx` and add a `404.html` that redirects to `index.html` (the
-standard GitHub Pages SPA workaround) — ask if you'd like this set up.
-
-## 4. Customize the theme
-
-Colors for both themes are defined in `tailwind.config.js` under
-`daisyui.themes` (`scanLight`, `scanDark`). Fonts (`Space Grotesk` for
-headings, `Inter` for body, `JetBrains Mono` for labels/data) are loaded in
-`src/index.css`.
-
-## Tech stack
-
-- [Vite](https://vitejs.dev/) + React 19
-- [React Router](https://reactrouter.com/) (`HashRouter`)
-- [Tailwind CSS](https://tailwindcss.com/) 3
-- [DaisyUI](https://daisyui.com/) 4
+Upload or deploy the generated `dist/` folder to your `shahidul-tashin.github.io` repository (via GitHub Actions or `gh-pages`).
