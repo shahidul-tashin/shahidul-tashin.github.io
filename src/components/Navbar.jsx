@@ -14,7 +14,7 @@ export default function Navbar() {
         <Link
           to="/"
           onClick={() => setMobileOpen(false)}
-          className="font-serif-academic text-9xl sm:text-xl font-semibold tracking-tight text-primary hover:opacity-85 transition-opacity whitespace-nowrap"
+          className="font-serif-academic text-sm sm:text-xl font-semibold tracking-tight text-primary hover:opacity-85 transition-opacity whitespace-nowrap"
         >
           {content.nav.brandName}
         </Link>

@@ -58,7 +58,7 @@ export default function AboutPage() {
 
         {/* Right: Name, Title, Bio & Academic Icon Row */}
         <div className="flex-1 text-center sm:text-left">
-          <h1 className="font-serif-academic text-3xl sm:text-4xl font-bold tracking-tight text-base-content">
+          <h1 className="font-serif-academic text-sm sm:text-4xl font-bold tracking-tight text-base-content">
             {content.hero.name}
           </h1>
 
