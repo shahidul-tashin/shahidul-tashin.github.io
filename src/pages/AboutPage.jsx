@@ -62,7 +62,7 @@ export default function AboutPage() {
             {content.hero.name}
           </h1>
 
-          <div className="mt-2 space-y-1 font-serif-academic text-base sm:text-lg text-primary font-medium leading-snug">
+          <div className="mt-2 space-y-0.5 font-serif-academic text-xs sm:text-[0.88rem] text-primary font-medium leading-snug">
             {(Array.isArray(content.hero.title)
               ? content.hero.title
               : [content.hero.title]
