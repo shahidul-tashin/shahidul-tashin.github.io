@@ -62,9 +62,14 @@ export default function AboutPage() {
             {content.hero.name}
           </h1>
 
-          <p className="mt-2 font-serif-academic text-base sm:text-lg text-primary font-medium leading-snug">
-            {content.hero.title}
-          </p>
+          <div className="mt-2 space-y-1 font-serif-academic text-base sm:text-lg text-primary font-medium leading-snug">
+            {(Array.isArray(content.hero.title)
+              ? content.hero.title
+              : [content.hero.title]
+            ).map((line, idx) => (
+              <p key={idx}>{line}</p>
+            ))}
+          </div>
 
           <div className="mt-2 flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1 text-xs sm:text-sm font-ui text-base-content/65">
             <span className="inline-flex items-center gap-1.5 font-medium text-primary/90 bg-primary/8 px-2.5 py-0.5 rounded-full border border-primary/20">
